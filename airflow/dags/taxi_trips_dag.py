@@ -43,7 +43,7 @@ with DAG(
     # 3. Generate Gold analytical datasets
     gold = SparkSubmitOperator(
         task_id="silver_to_gold",
-        application=f"{SCRIPTS}/gold_transform.py",
+        application=f"{SCRIPTS}/silver_to_gold.py",
         conn_id="spark_local",
         name="TaxiTrips_SilverToGold",
         verbose=True,
