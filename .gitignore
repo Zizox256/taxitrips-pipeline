@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+airflow/logs/
+data/
+config/simple_auth_manager_passwords.json
+hadoop/namenode/
+hadoop/datanode/
+.idea/
+.vscode/
